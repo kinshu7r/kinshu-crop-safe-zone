@@ -1,0 +1,30 @@
+{
+  "safe": [
+    100,
+    200,
+    980,
+    1620
+  ],
+  "boxes": [
+    {
+      "name": "headline",
+      "passes": true,
+      "overflow": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      }
+    },
+    {
+      "name": "caption",
+      "passes": false,
+      "overflow": {
+        "left": 60,
+        "top": 0,
+        "right": 0,
+        "bottom": 40
+      }
+    }
+  ]
+}
